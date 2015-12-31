@@ -23,6 +23,10 @@ Puis installer les librairies javascript nécessaires :
 
     bower update
 
+Mettre à jour la base de données
+    python manage.py migrate
+
+
 ## WSGI
 Il faut à présent configurer le serveur Http afin d'utiliser notre application en connectant le middleware WSGI du serveur hébergé sur pythonanywhere à notre application.
 Pour cela il faut éditer le WSGI de votre webapp définie dans Pythonanywhere avec : 
@@ -48,4 +52,8 @@ Pour déployer les ressources statiques sur le serveur, deux opérations sont n�
 
 puis ajouter l'url `/static/' en pointant sur le dossier `/home/<user>/Libreosteo/static/` dans l'interface d'administration de votre webapp.
 
+
+## Décharge de responsabilité
+Vous êtes responsables du traitement de l'information des patients. Si vous hébergez *Libreosteo* en dehors de votre cabinet (chez un hébergeur tel que pythonanywhere, gandi.net, ovh, etc.), n'oubliez pas de mettre en place un certificat SSL valide afin de chiffrer les communications entre votre navigateur au cabinet et le serveur.
+Deplus changez le **SECRET** en positionnant dans demonstration.py ou dans vos settings une passphrase utilisée pour la sécurisation des échanges.
 
