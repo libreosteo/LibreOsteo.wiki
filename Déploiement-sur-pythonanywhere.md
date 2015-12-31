@@ -55,5 +55,7 @@ puis ajouter l'url `/static/' en pointant sur le dossier `/home/<user>/Libreoste
 
 ## Décharge de responsabilité
 Vous êtes responsables du traitement de l'information des patients. Si vous hébergez *Libreosteo* en dehors de votre cabinet (chez un hébergeur tel que pythonanywhere, gandi.net, ovh, etc.), n'oubliez pas de mettre en place un certificat SSL valide afin de chiffrer les communications entre votre navigateur au cabinet et le serveur.
-Deplus changez le **SECRET** en positionnant dans demonstration.py ou dans vos settings une passphrase utilisée pour la sécurisation des échanges.
+Deplus changez le **SECRET_KEY** en positionnant dans `demonstration.py` ou dans vos settings une passphrase utilisée pour la sécurisation des échanges.
+
+Vous pouvez vous aider de ce gist pour générer une passphrase : https://gist.github.com/mattseymour/9205591
 
