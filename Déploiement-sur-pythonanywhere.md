@@ -11,13 +11,13 @@ Décompresser le tout dans un dossier nommé *Libreosteo*. A la racine seront pl
 ## Installation des dépendances
 placez vous dans le répertoire *Libreosteo* et activez l'environnement virtualenvs avec `workon`.
 
-Désactiver la ligne du fichier *requirements.txt* avec : 
-
-    sed -i -e 's/cx_freeze/#cx_freeze/g' requirements.txt
 
 Lancez la commande : 
 
-    pip install -r requirements.txt
+    pip install -r requirements/requ-py2.txt
+si vous êtes sous python 2 sinon
+  
+    pip install -r requirements/requirements.txt
 
 Puis installer les librairies javascript nécessaires : 
 
