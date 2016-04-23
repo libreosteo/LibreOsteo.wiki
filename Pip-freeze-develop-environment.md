@@ -1,25 +1,24 @@
-CherryPy==3.8.0
-Django==1.8
-Whoosh==2.7.0
-argparse==1.2.1
-chardet==2.3.0
-colorama==0.3.7
-django-angular==0.7.15
-django-appconf==1.0.1
-django-filter==0.11.0
-django-haystack==2.4.0
-django-pdb==0.4.2
-django-statici18n==1.1.5
-djangorestframework==3.3.2
-funcsigs==1.0.0
-mock==2.0.0
-ordereddict==1.1
-pbr==1.9.1
-pkginfo==1.2.1
-requests==2.9.1
-requests-toolbelt==0.6.0
-setuptools-git==1.1
-six==1.10.0
-twine==1.6.5
-wsgiref==0.1.2
-zest.releaser==6.6.4
+    CherryPy==3.8.0
+    Django==1.8
+    Whoosh==2.7.0
+    argparse==1.2.1
+    colorama==0.3.7
+    django-angular==0.7.15
+    django-appconf==1.0.1
+    django-filter==0.11.0
+    django-haystack==2.4.0
+    django-pdb==0.4.2
+    django-statici18n==1.1.5
+    djangorestframework==3.3.2
+    funcsigs==1.0.0
+    mock==2.0.0
+    ordereddict==1.1
+    pbr==1.9.1
+    pkginfo==1.2.1
+    requests==2.9.1
+    requests-toolbelt==0.6.0
+    setuptools-git==1.1
+    six==1.10.0
+    twine==1.6.5
+    wsgiref==0.1.2
+    zest.releaser==6.6.4
