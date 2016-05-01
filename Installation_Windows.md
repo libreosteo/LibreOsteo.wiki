@@ -1,6 +1,6 @@
 # Installation sur Windows #
 
-1. Télécharger l'installeur depuis le site : http://libreosteo.olympe.in/
+1. Télécharger l'installeur depuis le site : http://libreosteo.github.io/
 1. Lancer le ``setup.exe``
 1. Suivez les étapes d'installation
 
