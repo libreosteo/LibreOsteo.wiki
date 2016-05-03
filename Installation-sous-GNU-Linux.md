@@ -25,3 +25,6 @@ Rechercher la bonne version :
     NAME                      DESCRIPTION                                     STARS     OFFICIAL   AUTOMATED
     littlejo/libreosteo-0.4   webapps for osteopaths to manage patients ...   0                    
     littlejo/libreosteo-0.5   webapps for osteopaths to manage patients ...   0                    `
+
+Pour récupérer une version :
+`sudo docker pull littlejo/libreosteo-0.5`
