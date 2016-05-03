@@ -44,3 +44,5 @@ http://127.0.0.1:8085/
 Maintenant que l'instance est créée, au démarrage de l'ordinateur, il faut la lancer de la manière suivante :
 
 `sudo docker start libreosteo_ins`
+
+Il est ainsi possible au démarrage de l'ordinateur de lancer cette commande dans un fichier tel que /etc/rc.local et ainsi ne pas se préocupper que ça fonctionne avec docker
