@@ -37,7 +37,7 @@ La première fois lancer l'instance libreosteo_ins :
 
 Puis connecter vous sur votre navigateur pour définir le compte administrateur :
 
-http://127.0.0.1:8085/
+[http://127.0.0.1:8085/](http://127.0.0.1:8085/)
 
 ### Lancement de libreosteo ###
 
@@ -45,7 +45,7 @@ Maintenant que l'instance est créée, au démarrage de l'ordinateur, il faut la
 
 `sudo docker start libreosteo_ins`
 
-Il est ainsi possible au démarrage de l'ordinateur de lancer automatiquement cette commande dans un script tel que /etc/rc.local et ainsi ne pas se préocupper que ça fonctionne avec docker.
+Il est ainsi possible au démarrage de l'ordinateur de lancer automatiquement cette commande dans un script tel que `/etc/rc.local` et ainsi ne pas se préocupper que ça fonctionne avec docker.
 
 ### Backup/Mis à jour de libreosteo ###
 
@@ -60,6 +60,6 @@ Si vous voulez créer une deuxième instance, il suffit de changer de port (par 
 `sudo docker run --name libreosteo_ins2 -m 256m -d -p 8086:8085 littlejo/libreosteo-0.5`
 
 Il suffit alors d'aller sur :
-http://127.0.0.1:8086/
+[http://127.0.0.1:8086/](http://127.0.0.1:8086/)
 
 Je vous laisse deviner comment créer 100 instances et ainsi comment créer une solution cloud de libreosteo ;)
