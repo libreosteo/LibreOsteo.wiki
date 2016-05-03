@@ -30,3 +30,7 @@ Rechercher la bonne version :
 Pour récupérer une version :
 
 `sudo docker pull littlejo/libreosteo-0.5`
+
+La première fois lancer l'instance libreosteo_ins :
+
+`sudo docker run --name libreosteo_ins -m 256m -d -p 8085:8085 littlejo/libreosteo-0.5`
