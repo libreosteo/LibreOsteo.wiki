@@ -61,3 +61,5 @@ Si vous voulez créer une deuxième instance, il suffit de changer de port (par 
 
 Il suffit alors d'aller sur :
 http://127.0.0.1:8086/
+
+Je vous laisse deviner comment créer 100 instances et ainsi comment créer une solution cloud de libreosteo ;)
