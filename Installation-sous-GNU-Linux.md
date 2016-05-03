@@ -53,7 +53,14 @@ TODO
 
 ### Mot de passe oubliée ###
 
-TODO
+Pour changer le mot de passe, d'un utilisateur :
+
+`sudo docker exec -i -t libreosteo_ins python manage.py changepassword littlejo`
+
+    Changing password for user 'littlejo'
+    Password: 
+    Password (again): 
+    Password changed successfully for user 'littlejo'
 
 ### Fonctionnalités avancées ###
 
