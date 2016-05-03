@@ -39,4 +39,8 @@ Puis connecter vous sur votre navigateur pour définir le compte administrateur 
 
 http://127.0.0.1:8085/
 
+### Lancement de libreosteo ###
 
+Maintenant que l'instance est créée, au démarrage de l'ordinateur, il faut la lancer de la manière suivante :
+
+`sudo docker start libreosteo_ins`
