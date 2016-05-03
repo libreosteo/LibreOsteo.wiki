@@ -34,3 +34,7 @@ Pour récupérer une version :
 La première fois lancer l'instance libreosteo_ins :
 
 `sudo docker run --name libreosteo_ins -m 256m -d -p 8085:8085 littlejo/libreosteo-0.5`
+
+Puis connecter vous sur votre navigateur :
+
+http://127.0.0.1:8085/
