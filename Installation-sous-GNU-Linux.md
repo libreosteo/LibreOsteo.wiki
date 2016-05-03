@@ -63,3 +63,20 @@ Il suffit alors d'aller sur :
 [http://127.0.0.1:8086/](http://127.0.0.1:8086/)
 
 Je vous laisse deviner comment créer 100 instances et ainsi comment créer une solution cloud de libreosteo ;)
+
+#### Arrêter une instance de l'image ####
+
+Rien de bien compliquer :
+
+`sudo docker stop libreosteo_ins2`
+
+#### Supprimer une instance de l'image ####
+
+Il faut vérifier que cette instance est bien arrêter :
+
+    sudo docker ps 
+    CONTAINER ID        IMAGE                     COMMAND              CREATED             STATUS              PORTS                    NAMES
+    4461b404831f        littlejo/libreosteo-0.5   "python server.py"   44 minutes ago      Up 25 minutes             0.0.0.0:8085->8085/tcp   libreosteo_ins
+
+
+`sudo docker rm libreosteo_ins2`
