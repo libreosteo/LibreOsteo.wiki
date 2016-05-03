@@ -53,7 +53,7 @@ TODO
 
 ### Mot de passe oubliée ###
 
-Pour changer le mot de passe, d'un utilisateur :
+Pour changer le mot de passe, d'un utilisateur (ici littlejo) :
 
 `sudo docker exec -i -t libreosteo_ins python manage.py changepassword littlejo`
 
