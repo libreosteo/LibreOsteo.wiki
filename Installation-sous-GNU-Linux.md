@@ -18,7 +18,8 @@ par exemple, sous Ubuntu
 
 ### Installation de libreosteo ###
 
-Rechercher la bonne version : 
+Rechercher la bonne version :
+
 `sudo docker search libreosteo`
 
 
@@ -27,4 +28,5 @@ Rechercher la bonne version :
     littlejo/libreosteo-0.5   webapps for osteopaths to manage patients ...   0                    `
 
 Pour récupérer une version :
+
 `sudo docker pull littlejo/libreosteo-0.5`
