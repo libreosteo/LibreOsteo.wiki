@@ -46,3 +46,18 @@ Maintenant que l'instance est créée, au démarrage de l'ordinateur, il faut la
 `sudo docker start libreosteo_ins`
 
 Il est ainsi possible au démarrage de l'ordinateur de lancer cette commande dans un fichier tel que /etc/rc.local et ainsi ne pas se préocupper que ça fonctionne avec docker.
+
+### Backup/Mis à jour de libreosteo ###
+
+TODO
+
+### Fonctionnalité avancée ###
+
+#### Créer plusieurs instances de l'image ####
+
+Si vous voulez créer une deuxième instance, il suffit de changer de port (par exemple pour le port 8086) :
+
+`sudo docker run --name libreosteo_ins2 -m 256m -d -p 8086:8085 littlejo/libreosteo-0.5`
+
+Il suffit alors d'aller sur :
+http://127.0.0.1:8086/
