@@ -51,6 +51,10 @@ Il est ainsi possible au démarrage de l'ordinateur de lancer automatiquement ce
 
 TODO
 
+### Mot de passe oubliée ###
+
+TODO
+
 ### Fonctionnalités avancées ###
 
 #### Créer plusieurs instances de l'image ####
