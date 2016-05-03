@@ -51,7 +51,7 @@ Il est ainsi possible au démarrage de l'ordinateur de lancer automatiquement ce
 
 TODO
 
-### Fonctionnalité avancée ###
+### Fonctionnalités avancées ###
 
 #### Créer plusieurs instances de l'image ####
 
