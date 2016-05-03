@@ -9,3 +9,17 @@ Pour installer tout ceci : ``sudo apt-get install nodejs python2.7 python-pip vi
 Libreosteo va s'exécuter dans un environnement virtuel python.
 
 ## Installation avec docker ##
+
+### Installation de docker ###
+
+par exemple, sous Ubuntu
+
+`sudo apt-get install docker.io`
+
+### Installation de libreosteo ###
+
+Rechercher la bonne version : 
+`sudo docker search libreosteo
+ NAME                      DESCRIPTION                                     STARS     OFFICIAL   AUTOMATED
+ littlejo/libreosteo-0.4   webapps for osteopaths to manage patients ...   0                    
+ littlejo/libreosteo-0.5   webapps for osteopaths to manage patients ...   0                    `
