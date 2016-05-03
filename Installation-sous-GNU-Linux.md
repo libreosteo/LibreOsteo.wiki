@@ -45,7 +45,7 @@ Maintenant que l'instance est créée, au démarrage de l'ordinateur, il faut la
 
 `sudo docker start libreosteo_ins`
 
-Il est ainsi possible au démarrage de l'ordinateur de lancer cette commande dans un fichier tel que /etc/rc.local et ainsi ne pas se préocupper que ça fonctionne avec docker.
+Il est ainsi possible au démarrage de l'ordinateur de lancer automatiquement cette commande dans un script tel que /etc/rc.local et ainsi ne pas se préocupper que ça fonctionne avec docker.
 
 ### Backup/Mis à jour de libreosteo ###
 
