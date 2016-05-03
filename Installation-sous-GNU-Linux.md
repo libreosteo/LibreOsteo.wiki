@@ -76,7 +76,7 @@ Rien de bien compliquer :
 
 #### Supprimer une instance de l'image ####
 
-Il faut vérifier que cette instance est bien arrêter :
+Il faut vérifier que cette instance est bien arrêtée :
 
     sudo docker ps 
     CONTAINER ID        IMAGE                     COMMAND              CREATED             STATUS              PORTS                    NAMES
