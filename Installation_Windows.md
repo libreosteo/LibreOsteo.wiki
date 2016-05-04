@@ -4,8 +4,7 @@
 1. Lancer le ``setup.exe``
 1. Suivez les étapes d'installation
 
-Si l'étape demande d'initialiser l'utilisateur principal, il est fortement conseillé de laisser la case cochée pour la première installation.
-
-Saisissez alors l'identifiant utilisateur et le mot de passe.
-
 Poursuivez l'installation jusqu'à l'étape finale.
+
+L'application sera accessible à l'adresse : http://localhost:8085/
+Un raccourci sera disponible sur le bureau (si vous l'avez demandé à l'installation) et/ou dans le menu.
