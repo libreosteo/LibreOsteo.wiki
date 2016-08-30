@@ -43,6 +43,8 @@ En utilisant le wsgi fourni, les settings django sont directement configuré pou
 
 Ainsi la base sqlite et l'indexation whoosh seront à la racine (dans le répertoire parent de *Libreosteo*) vous pouvez ainsi mettre à jour la version sans écraser votre base.
 
+    python manage.py migrate --settings Libreosteo.settings.demonstration
+
 ## Déployer les ressources statiques
 Pour déployer les ressources statiques sur le serveur, deux opérations sont nécessaires : 
  - rassembler toutes les ressources de l'application
