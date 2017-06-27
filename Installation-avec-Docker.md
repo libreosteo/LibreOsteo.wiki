@@ -35,6 +35,10 @@ Maintenant que l'instance est créée, au démarrage de l'ordinateur, il faut la
 
 `sudo docker start libreosteo_ins`
 
+Pour l'arrêter, il suffit :
+
+`sudo docker stop libreosteo_ins`
+
 ## Installation en production de libreosteo ##
 
 La solution précédente est simple et rapide. Cependant, pour la mettre dans un environnement de production, elle est déconseillée car vous aurez des chances de perdre les données de Libreosteo.
