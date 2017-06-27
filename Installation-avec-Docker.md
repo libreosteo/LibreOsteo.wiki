@@ -1,4 +1,4 @@
-## Installation avec docker ##
+## Tester Docker rapidement ##
 
 ### Installation de docker ###
 
@@ -34,8 +34,6 @@ Puis connecter vous sur votre navigateur pour définir le compte administrateur 
 Maintenant que l'instance est créée, au démarrage de l'ordinateur, il faut la lancer de la manière suivante :
 
 `sudo docker start libreosteo_ins`
-
-Il est ainsi possible au démarrage de l'ordinateur de lancer automatiquement cette commande dans un script tel que `/etc/rc.local` et ainsi ne pas se préocupper que ça fonctionne avec docker.
 
 ### Backup/Mis à jour de libreosteo ###
 
