@@ -35,6 +35,14 @@ Maintenant que l'instance est créée, au démarrage de l'ordinateur, il faut la
 
 `sudo docker start libreosteo_ins`
 
+## Installation en production de libreosteo ##
+
+La solution précédente est simple et rapide. Cependant, pour la mettre dans un environnement de production, elle est déconseillée car vous aurez des chances de perdre les données de Libreosteo.
+
+### docker compose ###
+
+Comme vous avez dû le remarquer dans la solution précédente, il y a beaucoup de paramètres dans la commande de lancement. L'idée de docker compose est d'utiliser un fichier pour regrouper tous ces paramètres.
+
 ### Backup/Mis à jour de libreosteo ###
 
 TODO
