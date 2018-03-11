@@ -59,3 +59,7 @@ TODO
 Pour supprimer l'instance par défaut :
 
 `sudo libreosteo remove`
+
+Si on veut supprimer une autre instance, il suffit d'indiquer son nom:
+
+ `sudo libreosteo preprod`
