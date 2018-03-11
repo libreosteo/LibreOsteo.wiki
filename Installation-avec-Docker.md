@@ -33,7 +33,7 @@ Pour restaurer ce fichier, il suffit à l'installation de libreosteo de cliquer 
 
 ### Mettre à jour libreostero ###
 
-`libreosteo update`
+`sudo libreosteo update`
 
 ### Mot de passe oubliée ###
 
