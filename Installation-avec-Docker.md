@@ -4,7 +4,7 @@
 
 voir https://docs.docker.com/install/
 
-par exemple, sous Ubuntu
+par exemple, sous Ubuntu, on peut installer le packager docker.io :
 
 `sudo apt-get install docker.io`
 
