@@ -26,6 +26,8 @@ Il suffit de taper les lignes suivantes :
 
 `libreosteo launch`
 
+Firefox se lance avec l'URL et le port de Libreosteo.
+
 ### Backup de libreosteo ###
 
 `sudo libreosteo backup`
