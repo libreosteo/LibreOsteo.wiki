@@ -22,23 +22,14 @@ par exemple, sous Ubuntu
 
 `sudo libreosteo launch`
 
+### Backup de libreosteo ###
 
-
-
-### Backup/Mis à jour de libreosteo ###
-
-TODO
+`sudo libreosteo backup`
 
 ### Mot de passe oubliée ###
 
-Pour changer le mot de passe, d'un utilisateur (ici littlejo) :
+`sudo libreosteo passwd user #user est l'utilisateur de libreosteo`
 
-`sudo docker exec -i -t libreosteo_ins python manage.py changepassword littlejo`
-
-    Changing password for user 'littlejo'
-    Password: 
-    Password (again): 
-    Password changed successfully for user 'littlejo'
 
 ### Fonctionnalités avancées ###
 
