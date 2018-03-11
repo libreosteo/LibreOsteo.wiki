@@ -10,7 +10,7 @@ par exemple, sous Ubuntu, on peut installer le packager docker.io :
 
 ### Installation de libreosteo ###
 
-Il suffit de taper les lignes suivantes 👍 
+Il suffit de taper les lignes suivantes :
 
 `git clone -b docker_new https://github.com/littlejo/Libreosteo.git`
 
