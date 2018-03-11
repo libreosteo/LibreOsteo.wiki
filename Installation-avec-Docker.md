@@ -47,7 +47,9 @@ Pour restaurer ce fichier, il suffit à l'installation de libreosteo de cliquer 
 
 ### Mot de passe oubliée ###
 
-`sudo libreosteo passwd user #user est l'utilisateur de libreosteo qui a été choisi a l'installation`
+`sudo libreosteo passwd user`
+
+user est l'utilisateur de libreosteo qui a été choisi a l'installation
 
 ### Se rappeler des commandes ###
 
