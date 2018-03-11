@@ -22,7 +22,7 @@ Il suffit de taper les lignes suivantes :
 
 ### Lancer libreostero ###
 
-`sudo libreosteo launch`
+`libreosteo launch`
 
 ### Backup de libreosteo ###
 
@@ -42,26 +42,20 @@ Pour restaurer ce fichier, il suffit à l'installation de libreosteo de cliquer 
 
 Si vous voulez créer une deuxième instance, il suffit de changer de port (par exemple pour le port 8086) :
 
-`sudo docker run --name libreosteo_ins2 -m 256m -d -p 8086:8085 littlejo/libreosteo-0.5`
+`sudo libreosteo install preprod 8086`
 
-Il suffit alors d'aller sur :
-[http://127.0.0.1:8086/](http://127.0.0.1:8086/)
+Il suffit de taper alors pour le lancer :
+
+`libreosteo launch preprod`
 
 Je vous laisse deviner comment créer 100 instances et ainsi comment créer une solution cloud de libreosteo ;)
 
 #### Arrêter une instance de l'image ####
 
-Rien de bien compliquer :
-
-`sudo docker stop libreosteo_ins2`
+TODO
 
 #### Supprimer une instance de l'image ####
 
-Il faut vérifier que cette instance est bien arrêtée :
+Pour supprimer l'instance par défaut :
 
-    sudo docker ps 
-    CONTAINER ID        IMAGE                     COMMAND              CREATED             STATUS              PORTS                    NAMES
-    4461b404831f        littlejo/libreosteo-0.5   "python server.py"   44 minutes ago      Up 25 minutes             0.0.0.0:8085->8085/tcp   libreosteo_ins
-
-
-`sudo docker rm libreosteo_ins2`
+`sudo libreosteo remove`
