@@ -1,6 +1,8 @@
-## Tester libreosteo rapidement ##
+## Installer libreosteo ##
 
 ### Installation de docker ###
+
+voir https://docs.docker.com/install/
 
 par exemple, sous Ubuntu
 
@@ -8,48 +10,17 @@ par exemple, sous Ubuntu
 
 ### Installation de libreosteo ###
 
-Rechercher la bonne version :
+`git clone -b docker_new https://github.com/littlejo/Libreosteo.git`
+`cd Libreosteo/Docker/deploy/sqlite/`
+`sudo ./install-libreosteo.sh`
+`sudo libreosteo install`
 
-`sudo docker search libreosteo`
+### Lancer libreostero ###
+
+`sudo libreosteo launch`
 
 
-    NAME                      DESCRIPTION                                     STARS     OFFICIAL   AUTOMATED
-    littlejo/libreosteo-0.4   webapps for osteopaths to manage patients ...   0                    
-    littlejo/libreosteo-0.5   webapps for osteopaths to manage patients ...   0                    `
 
-Pour récupérer une version :
-
-`sudo docker pull littlejo/libreosteo-0.5`
-
-La première fois lancer l'instance libreosteo_ins :
-
-`sudo docker run --name libreosteo_ins -m 256m -d -p 8085:8085 littlejo/libreosteo-0.5`
-
-Puis connecter vous sur votre navigateur pour définir le compte administrateur :
-
-[http://127.0.0.1:8085/](http://127.0.0.1:8085/)
-
-### Lancement de libreosteo ###
-
-Maintenant que l'instance est créée, au démarrage de l'ordinateur, il faut la lancer de la manière suivante :
-
-`sudo docker start libreosteo_ins`
-
-Pour l'arrêter, il suffit :
-
-`sudo docker stop libreosteo_ins`
-
-## Installation en production de libreosteo ##
-
-La solution précédente est simple et rapide. Cependant, pour la mettre dans un environnement de production, elle est déconseillée car vous aurez des chances de perdre les données de Libreosteo.
-
-### Installation de la dernière version de docker ###
-
-L'installation de la dernière version de Docker est conseillée.
-
-### docker compose ###
-
-Comme vous avez dû le remarquer dans la solution précédente, il y a beaucoup de paramètres dans la commande de lancement. L'idée de docker compose est d'utiliser un fichier pour regrouper tous ces paramètres.
 
 ### Backup/Mis à jour de libreosteo ###
 
