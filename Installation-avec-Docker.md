@@ -10,15 +10,21 @@ par exemple, sous Ubuntu, on peut installer le packager docker.io :
 
 ### Installation de libreosteo ###
 
-Il suffit de taper les lignes suivantes :
+Il suffit de taper les lignes suivantes 👍 
 
 `git clone -b docker_new https://github.com/littlejo/Libreosteo.git`
+
+Cela téléchargé les fichiers pour l'installation.
 
 `cd Libreosteo/Docker/deploy/sqlite/`
 
 `sudo ./install-libreosteo.sh`
 
+Cela va installer les scripts libreosteo.
+
 `sudo libreosteo install`
+
+Cela va démarrer Libreosteo.
 
 ## Utilisation simple ##
 
