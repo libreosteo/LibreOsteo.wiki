@@ -31,6 +31,10 @@ Il suffit de taper les lignes suivantes :
 Cela crée un fichier (du format : libreosteo-DATE-HEURE.db) `/var/backups/libreosteo/prod/`.
 Pour restaurer ce fichier, il suffit à l'installation de libreosteo de cliquer sur restaurer la base de données)
 
+### Mettre à jour libreostero ###
+
+`libreosteo update`
+
 ### Mot de passe oubliée ###
 
 `sudo libreosteo passwd user #user est l'utilisateur de libreosteo qui a été choisi a l'installation`
