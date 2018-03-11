@@ -51,7 +51,7 @@ Il ne reste plus qu'à supprimer le répertoire Libreosteo
 
 #### Créer plusieurs instances de l'image ####
 
-Si vous voulez créer une deuxième instance, il suffit de changer de port (par exemple pour le port 8086) :
+Si vous voulez créer une deuxième instance (par exemple qui a comme nom : preprod), il suffit de changer de port (par exemple pour le port 8086) :
 
 `sudo libreosteo install preprod 8086`
 
