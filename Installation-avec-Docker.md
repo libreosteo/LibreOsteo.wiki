@@ -61,9 +61,9 @@ Il suffit de taper alors pour le lancer :
 
 Je vous laisse deviner comment créer 100 instances et ainsi comment créer une solution cloud de libreosteo ;)
 
-#### Arrêter une instance de l'image ####
+#### Lister les instances ####
 
-TODO
+`libreosteo list`
 
 #### Supprimer une instance de l'image ####
 
