@@ -35,6 +35,13 @@ Pour restaurer ce fichier, il suffit à l'installation de libreosteo de cliquer 
 
 `sudo libreosteo passwd user #user est l'utilisateur de libreosteo qui a été choisi a l'installation`
 
+### Tout désinstaller ###
+
+`cd Libreosteo/Docker/deploy/sqlite/`
+
+`sudo ./uninstall-libreosteo.sh`
+
+Il ne reste plus qu'à supprimer le répertoire Libreosteo
 
 ### Fonctionnalités avancées ###
 
