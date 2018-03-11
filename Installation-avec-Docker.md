@@ -11,8 +11,11 @@ par exemple, sous Ubuntu
 ### Installation de libreosteo ###
 
 `git clone -b docker_new https://github.com/littlejo/Libreosteo.git`
+
 `cd Libreosteo/Docker/deploy/sqlite/`
+
 `sudo ./install-libreosteo.sh`
+
 `sudo libreosteo install`
 
 ### Lancer libreostero ###
