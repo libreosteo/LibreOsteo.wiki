@@ -10,6 +10,8 @@ par exemple, sous Ubuntu
 
 ### Installation de libreosteo ###
 
+Il suffit de taper les lignes suivantes :
+
 `git clone -b docker_new https://github.com/littlejo/Libreosteo.git`
 
 `cd Libreosteo/Docker/deploy/sqlite/`
