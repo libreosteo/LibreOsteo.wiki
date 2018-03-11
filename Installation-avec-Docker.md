@@ -20,6 +20,8 @@ Il suffit de taper les lignes suivantes :
 
 `sudo libreosteo install`
 
+## Utilisation simple ##
+
 ### Lancer libreosteo ###
 
 `libreosteo launch`
