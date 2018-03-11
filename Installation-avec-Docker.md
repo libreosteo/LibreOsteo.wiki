@@ -20,7 +20,7 @@ Il suffit de taper les lignes suivantes :
 
 `sudo libreosteo install`
 
-### Lancer libreostero ###
+### Lancer libreosteo ###
 
 `libreosteo launch`
 
@@ -31,7 +31,7 @@ Il suffit de taper les lignes suivantes :
 Cela crée un fichier (du format : libreosteo-DATE-HEURE.db) `/var/backups/libreosteo/prod/`.
 Pour restaurer ce fichier, il suffit à l'installation de libreosteo de cliquer sur restaurer la base de données)
 
-### Mettre à jour libreostero ###
+### Mettre à jour libreosteo ###
 
 `sudo libreosteo update`
 
