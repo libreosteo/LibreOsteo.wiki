@@ -53,6 +53,8 @@ Il ne reste plus qu'à supprimer le répertoire Libreosteo
 
 ### Fonctionnalités avancées ###
 
+Cette partie est intéressante si vous voulez ne pas utiliser la repo officiel de Libreosteo ou si vous voulez créer plusieurs instances.
+
 #### Créer plusieurs instances de l'image ####
 
 Si vous voulez créer une deuxième instance (par exemple qui a comme nom : preprod), il suffit de changer de port (par exemple pour le port 8086) :
