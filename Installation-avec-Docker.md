@@ -65,6 +65,10 @@ Je vous laisse deviner comment créer 100 instances et ainsi comment créer une 
 
 `libreosteo list`
 
+#### Changer le repo docker ####
+
+Modifier dans le fichier `/etc/libreosteo/settings.sh`, la variable IMAGE
+
 #### Supprimer une instance de l'image ####
 
 Pour supprimer l'instance par défaut :
