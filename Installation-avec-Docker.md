@@ -14,7 +14,7 @@ Il suffit de taper les lignes suivantes :
 
 `git clone -b docker_new https://github.com/littlejo/Libreosteo.git`
 
-Cela téléchargé les fichiers pour l'installation.
+Cela télécharge les fichiers pour l'installation.
 
 `cd Libreosteo/Docker/deploy/sqlite/`
 
