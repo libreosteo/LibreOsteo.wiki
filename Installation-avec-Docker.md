@@ -12,7 +12,7 @@ par exemple, sous Ubuntu, on peut installer le packager docker.io :
 
 Il suffit de taper les lignes suivantes :
 
-`git clone -b docker_new https://github.com/littlejo/Libreosteo.git`
+`git clone -b docker_new https://github.com/libreosteo/Libreosteo.git`
 
 Cela télécharge les fichiers pour l'installation.
 
