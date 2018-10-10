@@ -1,0 +1,84 @@
+# Sauvegarder la base patient
+## L'archivage
+Libreosteo fournit une fonction d'archivage de la base patient. C'est la méthode préconisée pour sauvegarder vos données. Vous pouvez ensuite les mettre sur un stockage distant (type cloud), disque dur externe, clé usb, etc.
+
+Pour cela, connectez vous sur Libreosteo. Une fois identifié correctement, dans le bandeau supérieur, déroulez le menu sous votre nom d'utilisateur. 
+
+<img src="https://i.screenshot.net/ve0zzh5">
+
+Choisissez la fonction Import/Export, puis cliquez sur lien "Obtenir l'archive". 
+<img src="https://i.screenshot.net/l96kkuz">
+
+
+Le fichier que vous obtenez permet la restauration complète de votre base lors d'une réinstallation de Libreosteo (sur une autre machine par exemple).
+
+## La sauvegarde de la base uniquement
+
+Ce cas consiste uniquement à sauvegarder le fichier base patient. La restauration dans ce cas ne peut être effectuée depuis le logiciel mais en remplaçant le fichier existant d'une installation de Libreosteo.
+
+Ce fichier se situe dans `~/Library/Application Support/Libreosteo` (Le ~ signifie votre dossier personnel, on appelle cela le `home`)
+Sous Finder <img src="https://support.apple.com/library/content/dam/edam/applecare/images/en_US/macos/macOS-high-sierra-finder-topic-icon.png" alt="Finder" width="25">, les dossiers sont traduits et il s'agit d'un dossier système. Il est caché par défaut dans votre dossier personnel.
+Avec Finder, utiliser le menu `Aller` puis maintenez la touche `Options` ou `Alt` enfoncée. Cliquez sur le lien `Bibliothèque` qui apparaît.
+Puis ouvrir le dossier `Application Support`, et enfin `Libreosteo`.
+Vous y verrez un certain nombre de fichier. La base patient est contenue entièrement dans le fichier `db.sqlite3`.
+Vous pouvez alors le sauvegarder. 
+
+Lors d'une restauration par remplacement de la base patient, c'est ici qu'il faudra remplacer le fichier db.sqlite3.
+
+Voici une petite vidéo qui vous en fait la démonstration : https://youtu.be/GLchdndkgec
+
+
+# Retrouver son identifiant / son mot de passe
+
+Pour retrouver son identifiant, ou bien réinitialiser son mot de passe, il va falloir utiliser des fonctions d'administration de Libreosteo.
+
+Ouvrez votre `Terminal` (Depuis le lanceur, tapez Terminal, ou bien cherchez dans `Applications/Utilitaires`).
+Vous obtenez un accès comme ceci : 
+
+<img src="https://s1.qwant.com/thumbr/0x380/0/f/b4b0d4945981773a3be93c2c580a8b3a1514f3ac3c6746636a59cda25cf7eb/MacOSXSetUp.png?u=https%3A%2F%2Fassets.digitalocean.com%2Farticles%2Feng_python%2FOSXSetUp%2FMacOSXSetUp.png&q=0&b=1&p=0&a=1">
+
+Dans la suite de cet article nous supposerons que le login de l'utilisateur est `demo`.
+
+## Reinitialiser le mot de passe
+
+Saisissez la commande suivante : 
+    `/Applications/Libreosteo.app/Contents/MacOS/manage changepassword demo`
+
+Une clé apparaît, c'est la saisie du mot de passe qui est masquée, mais tout ce que vous frappez au clavier est considérée comme le mot de passe. Validez votre saisie en frappant la touche "Entréé".
+
+Une confirmation vous est demandée.
+
+<img src="https://i.screenshot.net/r0py7ig">
+
+Le mot de passe est changé :+1: 
+
+## Retrouver son identifiant
+
+De la même manière dans le terminal, saisissez la commande suivante : 
+    `/Applications/Libreosteo.app/Contents/MacOS/manage shell`
+
+Puis dans la console qui apparaît saisissez la séquence de ligne suivante : 
+
+    from django.contrib.auth.models import User
+    User.objects.all()[0]
+
+Votre nom d'utilisateur administrateur de Libreosteo apparaîtra après `<User: ` comme surligné sur la capture suivante.
+
+<img src="https://i.screenshot.net/lepgzfd">
+
+# En cas de problème
+
+Si il s'agit d'un problème d'exécution, il vous faudra fournir le maximum d'information aux développeurs : 
+ - le système utilisé
+ - la version du système
+ - les logs d'installation
+ - les logs d'exécution du logiciel
+
+## Les logs d'installation de Libreosteo
+Après une installation de Libreosteo, si quelque chose s'est mal passé, les développeurs peuvent en avoir des traces dans le fichier système `install.log`
+
+Pour cela utilisez l'application `Console` de Mac Os X <img src="https://s2.qwant.com/thumbr/0x0/e/6/14c0c5a66568a38b5c17f518c1c3e2eee702c49e4c16c63f0c2f23c6455564/console-mac-icon-300x259.jpg?u=http%3A%2F%2Fcdn.osxdaily.com%2Fwp-content%2Fuploads%2F2015%2F04%2Fconsole-mac-icon-300x259.jpg&q=0&b=1&p=0&a=1" width="25">.
+Une fois ouverte naviguez dans la liste à gauche pour accéder au noeud de l'arbre `/var/log`
+
+Puis descendez à nouveau jusqu'au fichier `install.log`
+
