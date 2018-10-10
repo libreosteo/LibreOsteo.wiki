@@ -89,3 +89,11 @@ Puis descendez à nouveau jusqu'au fichier `install.log` et faites le clic-droit
 Il ne vous reste plus qu'à l'envoyer ou le copier pour le fournir aux développeurs.
 
 <img src="https://i.screenshot.net/lx0epc1">
+
+## Les logs d'exécution du logiciel
+
+Ces fichiers se situent dans `~/Library/Application Support/Libreosteo` (Le ~ signifie votre dossier personnel, on appelle cela le `home`)
+Sous Finder <img src="https://support.apple.com/library/content/dam/edam/applecare/images/en_US/macos/macOS-high-sierra-finder-topic-icon.png" alt="Finder" width="25">, les dossiers sont traduits et il s'agit d'un dossier système. Il est caché par défaut dans votre dossier personnel.
+Avec Finder, utiliser le menu `Aller` puis maintenez la touche `Options` ou `Alt` enfoncée. Cliquez sur le lien `Bibliothèque` qui apparaît.
+Puis ouvrir le dossier `Application Support`, et enfin `Libreosteo`.
+Vous y verrez un certain nombre de fichiers, il faut prendre alors `errors.log` et `access.log` et les fournir aux développeurs
