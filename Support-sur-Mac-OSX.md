@@ -62,7 +62,7 @@ Puis dans la console qui apparaît saisissez la séquence de ligne suivante :
     from django.contrib.auth.models import User
     User.objects.all()[0]
 
-Votre nom d'utilisateur administrateur de Libreosteo apparaîtra après `<User: ` comme surligné sur la capture suivante.
+Votre nom d'utilisateur administrateur de Libreosteo apparaîtra après `<User: ` comme surligné sur la capture suivante. Faire la combinaison de touche `Ctrl+D` pour sortir de cette fonction (affiche `^D` dans le Terminal)
 
 <img src="https://i.screenshot.net/lepgzfd">
 
