@@ -80,5 +80,12 @@ Après une installation de Libreosteo, si quelque chose s'est mal passé, les d�
 Pour cela utilisez l'application `Console` de Mac Os X <img src="https://s2.qwant.com/thumbr/0x0/e/6/14c0c5a66568a38b5c17f518c1c3e2eee702c49e4c16c63f0c2f23c6455564/console-mac-icon-300x259.jpg?u=http%3A%2F%2Fcdn.osxdaily.com%2Fwp-content%2Fuploads%2F2015%2F04%2Fconsole-mac-icon-300x259.jpg&q=0&b=1&p=0&a=1" width="25">.
 Une fois ouverte naviguez dans la liste à gauche pour accéder au noeud de l'arbre `/var/log`
 
-Puis descendez à nouveau jusqu'au fichier `install.log`
+<img src="https://i.screenshot.net/l9pjobw">
 
+Puis descendez à nouveau jusqu'au fichier `install.log` et faites le clic-droit pour avoir le menu contextuel sur l'élément sélectionné. Ouvrez l'emplacement du fichier dans Finder.
+
+<img src="https://i.screenshot.net/96p5gbd">
+
+Il ne vous reste plus qu'à l'envoyer ou le copier pour le fournir aux développeurs.
+
+<img src="https://i.screenshot.net/lx0epc1">
