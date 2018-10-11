@@ -44,7 +44,7 @@ Dans la suite de cet article nous supposerons que le login de l'utilisateur est 
 Saisissez la commande suivante : 
     `/Applications/Libreosteo.app/Contents/MacOS/manage changepassword demo`
 
-Une clé apparaît, c'est la saisie du mot de passe qui est masquée, mais tout ce que vous frappez au clavier est considérée comme le mot de passe. Validez votre saisie en frappant la touche "Entréé".
+Une clé apparaît, c'est la saisie du mot de passe qui est masquée, mais tout ce que vous frappez au clavier est considérée comme le mot de passe. Validez votre saisie en frappant la touche "Entrée".
 
 Une confirmation vous est demandée.
 
