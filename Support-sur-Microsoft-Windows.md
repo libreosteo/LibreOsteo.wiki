@@ -15,50 +15,90 @@ Le fichier que vous obtenez permet la restauration complète de votre base lors 
 
 ## La sauvegarde de la base uniquement
 
-Ce cas consiste uniquement à sauvegarder le fichier base patient. La restauration dans ce cas ne peut être effectuée depuis le logiciel mais en remplaçant le fichier existant d'une installation de Libreosteo.
+Ce cas consiste uniquement à sauvegarder le fichier base patient (nommé `db.sqlite3`). La restauration dans ce cas ne peut être effectuée depuis le logiciel mais en remplaçant le fichier existant d'une installation de Libreosteo.
 
+Ce fichier se situe dans `C:\Program Files (x86)\Libreosteo` pour une installation standard. Si vous avez modifié le chemin lors de l'installation, veuillez vous référer au chemin saisi lors de l'installation du logiciel.
 
+ - Ouvrez l'explorateur de fichiers
+<img src="https://msegceporticoprodassets.blob.core.windows.net/asset-blobs/15415_fr_1"/> 
+
+ - Se rendre sur Disque Local (C:)
+ - Puis le dossier `Program Files (x86)` et enfin `Libreosteo`
+
+Le fichier db.sqlite3 est alors à sauvegarder. Si vous voulez restaurer une base à un instant donné, remplacer le fichier alors situé à cet emplacement par votre sauvegarde.
 
 # Retrouver son identifiant / son mot de passe
 
 Pour retrouver son identifiant, ou bien réinitialiser son mot de passe, il va falloir utiliser des fonctions d'administration de Libreosteo.
 
+ - Ouvrez votre Explorateur de fichiers
+<img src="https://msegceporticoprodassets.blob.core.windows.net/asset-blobs/15415_fr_1"/> 
 
-Dans la suite de cet article nous supposerons que le login de l'utilisateur est `demo`.
+ - Se rendre sur Disque Local (C:)
+ - Puis le dossier `Program Files (x86)` et enfin `Libreosteo`
+ - Ensuite aller dans le menu `Fichier`, `Ouvrir Windows PowerShell`
+ - Cliquez sur `Ouvrir Windows PowerShell en tant qu'administrateur` 
+<img src="https://i.screenshot.net/voq1mhq" />
+
+ - Confirmez l'ouverture de Windows PowerShell, en autorisant l'application
+<img src="https://i.screenshot.net/vr5jpfg" />
+
+**Dans la suite de cet article nous supposerons que le login de l'utilisateur est `demo`.**
 
 ## Reinitialiser le mot de passe
 
-Saisissez la commande suivante : 
-    ``
+Saisissez la commande suivante dans PowerShell.
+    `.\manager.exe changepassword demo`
+
+<img src="https://i.screenshot.net/vynq0hx" />
 
 
+Après le mot `Password:`, vous devez saisir le nouveau mot de passe. Cette saisie est masquée, mais tout ce que vous frappez au clavier est considérée comme le mot de passe. Validez votre saisie en frappant la touche "Entrée".
 
 Une confirmation vous est demandée.
 
-
+<img src="https://i.screenshot.net/vypnzc4" />
 
 Le mot de passe est changé :+1: 
 
 ## Retrouver son identifiant
 
 De la même manière dans le terminal, saisissez la commande suivante : 
-    ``
+    `.\manager.exe shell`
+
+<img src="https://i.screenshot.net/vl4kgam" />
 
 Puis dans la console qui apparaît saisissez la séquence de ligne suivante : 
 
     from django.contrib.auth.models import User
     User.objects.all()[0]
 
-Votre nom d'utilisateur administrateur de Libreosteo apparaîtra après `<User: ` comme surligné sur la capture suivante. Faire la combinaison de touche `Ctrl+D` pour sortir de cette fonction (affiche `^D` dans le Terminal)
+Votre nom d'utilisateur administrateur de Libreosteo apparaîtra après `<User: ` comme surligné sur la capture suivante. Vous pouvez alors fermer Windows PowerShell par la croix en haut à droite.
 
-
+<img src="https://i.screenshot.net/v9rkgie" />
 
 # En cas de problème
 
-Si il s'agit d'un problème d'exécution, il vous faudra fournir le maximum d'information aux développeurs : 
+S'il s'agit d'un problème d'exécution, il vous faudra fournir le maximum d'information aux développeurs : 
  - le système utilisé
  - la version du système
  - les logs d'exécution du logiciel
 
 ## Les logs d'exécution du logiciel
 
+Les logs d'exécution du logiciel se situent dans le dossier d'installation de Libreosteo. Par défaut, il s'agit de `C:\Program Files (x86)\Libreosteo`. 
+
+ - ouvrez votre Explorateur de Fichiers
+<img src="https://msegceporticoprodassets.blob.core.windows.net/asset-blobs/15415_fr_1"/> 
+
+ - Se rendre sur Disque Local (C:)
+ - Puis le dossier `Program Files (x86)` et enfin `Libreosteo`
+
+Les fichiers à récupérer sont alors : 
+
+ - access
+ - errors
+ - libreosteo_access
+ - libreosteo_errors
+
+<img src="https://i.screenshot.net/v85eot0" />
