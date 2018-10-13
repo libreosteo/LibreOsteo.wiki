@@ -17,7 +17,7 @@ Il faut donc assurer dans tout votre processus que la machine est en sécurité 
 C'est différent si le logiciel est hébergé et que vous payez un service pour accéder à ce logiciel et ses données. C'est l'hébergeur ou le fournisseur de service de vous garantir sa conformité quant au respect des données.
 
 A noter, la CNIL propose des outils pour assurer votre conformité.
-Il vous faut donc informer (par exemple dans la salle d'attente), que des données personnelles leur sont demandé dans le cadre de l'exercice du traitement ostéopathique et qu'ils peuvent accéder à ses informations et demander leur suppression simplement.
+Il vous faut donc informer (par exemple dans la salle d'attente), que des données personnelles leur sont demandées dans le cadre de l'exercice du traitement ostéopathique et qu'ils peuvent accéder à ses informations et demander leur suppression simplement.
 
  - https://www.cnil.fr/fr/rgpd-et-professionnels-de-sante-liberaux-ce-que-vous-devez-savoir
  - https://www.cnil.fr/fr/cnil-direct/question/546
