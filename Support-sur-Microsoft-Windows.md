@@ -1,5 +1,5 @@
 # Sauvegarder la base patient
-WARNING : En Travaux :)
+
 ## L'archivage
 Libreosteo fournit une fonction d'archivage de la base patient. C'est la méthode préconisée pour sauvegarder vos données. Vous pouvez ensuite les mettre sur un stockage distant (type cloud), disque dur externe, clé usb, etc.
 
