@@ -1,3 +1,5 @@
+Cette méthode d'installation est parfaite pour tester libreosteo rapidement sans connaissance particulière. Cependant, il y a deux logiciels à installer : Docker et git.
+
 ## Installer libreosteo ##
 
 ### Installation de docker ###
