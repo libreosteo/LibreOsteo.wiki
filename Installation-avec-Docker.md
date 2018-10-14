@@ -65,7 +65,7 @@ Il ne reste plus qu'à supprimer le répertoire Libreosteo
 
 ### Fonctionnalités avancées ###
 
-Cette partie est intéressante si vous voulez ne pas utiliser la repo officiel de Libreosteo ou si vous voulez créer plusieurs instances.
+Cette partie est intéressante si vous voulez ne pas utiliser le repo officiel de Libreosteo ou si vous voulez créer plusieurs instances.
 
 #### Créer plusieurs instances de l'image ####
 
