@@ -27,6 +27,10 @@ Ce fichier se situe dans `C:\Program Files (x86)\Libreosteo` pour une installati
 
 Le fichier db.sqlite3 est alors à sauvegarder. Si vous voulez restaurer une base à un instant donné, remplacer le fichier alors situé à cet emplacement par votre sauvegarde.
 
+Il vous faudra "Reindexer" la base ensuite pour que la recherche fonctionne.
+
+Cette fonction est disponible dans le menu utilisateur directement lorsque l'on est identifié en tant qu'administrateur.
+
 # Retrouver son identifiant / son mot de passe
 
 Pour retrouver son identifiant, ou bien réinitialiser son mot de passe, il va falloir utiliser des fonctions d'administration de Libreosteo.
