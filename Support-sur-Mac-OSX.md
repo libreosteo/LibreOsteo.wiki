@@ -27,6 +27,10 @@ Lors d'une restauration par remplacement de la base patient, c'est ici qu'il fau
 
 Voici une petite vidéo qui vous en fait la démonstration : https://youtu.be/GLchdndkgec
 
+Il vous faudra "Reindexer" la base ensuite pour que la recherche fonctionne.
+
+Cette fonction est disponible dans le menu utilisateur directement lorsque l'on est identifié en tant qu'administrateur.
+
 
 # Retrouver son identifiant / son mot de passe
 
