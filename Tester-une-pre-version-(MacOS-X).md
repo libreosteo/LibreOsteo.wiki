@@ -1,6 +1,5 @@
 Si vous lisez cette page c'est sans doute que vous êtes sur le point de tester une version non encore finalisée.
 Attention, une version non finalisée peut encore contenir des bugs bloquant, voir même corrompre votre base de données. C'est pourquoi, tester une pré-version doit être fait en ayant conscience de ceci, et en ayant effectué les sauvegardes nécessaires de la base patient. A savoir :
- - via un archivage de la base depuis le logiciel (voir [cette page](https://github.com/libreosteo/Libreosteo/wiki/Support-sur-Mac-OSX))
  - via une sauvegarde du fichier db.sqlite3 (voir [cette page](https://github.com/libreosteo/Libreosteo/wiki/Support-sur-Mac-OSX#la-sauvegarde-de-la-base-uniquement))
 
 Ainsi votre base de données est sauvegardée en l'état avant la mise à jour avec une pré-version. Il faut garder cette sauvegarde précieusement car elle sera toujours le point de départ de tout test avec une pré-version. Une base de données mise à jour ou modifiée avec une pré-version peut ne plus être compatible avec toute autre version ultérieure.
