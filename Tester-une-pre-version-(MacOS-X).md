@@ -17,6 +17,9 @@ Procéder aux différentes étapes ci-dessous. Ci l'une de ses étapes se trouve
 2. Installer la pré-version sur votre machine
 3. Re-démarrer la machine
 4. Démarrer l'application
+> L'application se décompose en Libreosteo (qui ouvre le navigateur à la bonne adresse)
+>
+> et LibreosteoService qui fournit le logiciel au navigateur
 5. Tester la recherche patient (Attention l'index de votre base de données doit être à jour, n'hésitez pas à relancer l'indexation avant ce test)
 6. Ajouter un patient de test
 7. Procéder à une consultation
@@ -24,6 +27,15 @@ Procéder aux différentes étapes ci-dessous. Ci l'une de ses étapes se trouve
 9. Imprimer la facture (ou bien ouvrir la fenêtre d'impression uniquement)
 10. Fermer l'application
 11. Désinstaller l'application
+> La désinstallation change de procédure due à la nouvelle architecture...
+>
+> L'application Libreosteo peut être supprimée en mettant l'application à la Corbeille.
+>
+> Pour LibreosteoService, ce n'est pas possible car l'application est en fonctionnement.
+> Il faut alors ouvrir un Terminal, et faire : 
+>
+>`sudo /Applications/LibreosteoService.app/Contents/MacOS/uninstall.sh`
+
 12. Réinstaller la version officielle et écraser la base de données avec votre sauvegarde.
 
 # Ecrire un rapport de test
