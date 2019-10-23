@@ -13,11 +13,11 @@ Choisissez la fonction Import/Export, puis cliquez sur lien "Obtenir l'archive".
 
 Le fichier que vous obtenez permet la restauration complète de votre base lors d'une réinstallation de Libreosteo (sur une autre machine par exemple).
 
-## La sauvegarde de la base uniquement
+## La sauvegarde de la base et des documents en mode dégradé
 
-Ce cas consiste uniquement à sauvegarder le fichier base patient (nommé `db.sqlite3`). La restauration dans ce cas ne peut être effectuée depuis le logiciel mais en remplaçant le fichier existant d'une installation de Libreosteo.
+Ce cas consiste uniquement à sauvegarder le fichier base patient (nommé `db.sqlite3`) et le dossier `media`. La restauration dans ce cas ne peut être effectuée depuis le logiciel mais en remplaçant le fichier existant `db.sqlite3`  d'une installation de Libreosteo et plaçant le dossier `media`
 
-Ce fichier se situe dans `C:\Program Files (x86)\Libreosteo` pour une installation standard. Si vous avez modifié le chemin lors de l'installation, veuillez vous référer au chemin saisi lors de l'installation du logiciel.
+Ce fichier `db.sqlite3` et dossier `media` se situent dans `C:\Program Files (x86)\Libreosteo` pour une installation standard. Si vous avez modifié le chemin lors de l'installation, veuillez vous référer au chemin saisi lors de l'installation du logiciel.
 
  - Ouvrez l'explorateur de fichiers
 <img src="https://msegceporticoprodassets.blob.core.windows.net/asset-blobs/15415_fr_1"/> 
@@ -25,7 +25,7 @@ Ce fichier se situe dans `C:\Program Files (x86)\Libreosteo` pour une installati
  - Se rendre sur Disque Local (C:)
  - Puis le dossier `Program Files (x86)` et enfin `Libreosteo`
 
-Le fichier db.sqlite3 est alors à sauvegarder. Si vous voulez restaurer une base à un instant donné, remplacer le fichier alors situé à cet emplacement par votre sauvegarde.
+Le fichier `db.sqlite3` est alors à sauvegarder ainsi que le dossier `media`. Si vous voulez restaurer une base à un instant donné, remplacer le fichier alors situé à cet emplacement par votre sauvegarde avec le dossier `media` correspondant. Ils doivent être synchronisés (ie. sauvegardés en même temps, restaurés en même temps).
 
 Il vous faudra "Reindexer" la base ensuite pour que la recherche fonctionne.
 
