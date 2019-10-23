@@ -16,7 +16,7 @@ Le fichier que vous obtenez permet la restauration complète de votre base ainsi
 
 Ce cas consiste uniquement à sauvegarder le fichier base patient (nommé `db.sqlite3`) et le dossier `media`. La restauration dans ce cas ne peut être effectuée depuis le logiciel mais en remplaçant le fichier existant `db.sqlite3` d'une installation de Libreosteo et plaçant le dossier `media`.
 
-Ce fichier `db.sqlite3` se situe dans `~/Library/Application Support/Libreosteo` (Le ~ signifie votre dossier personnel, on appelle cela le `home`)
+Ce fichier `db.sqlite3` et dossier `media` se situent dans `~/Library/Application Support/Libreosteo` (Le ~ signifie votre dossier personnel, on appelle cela le `home`)
 Sous Finder <img src="https://support.apple.com/library/content/dam/edam/applecare/images/en_US/macos/macOS-high-sierra-finder-topic-icon.png" alt="Finder" width="25">, les dossiers sont traduits et il s'agit d'un dossier système. Il est caché par défaut dans votre dossier personnel.
 Avec Finder, utiliser le menu `Aller` puis maintenez la touche `Options` ou `Alt` enfoncée. Cliquez sur le lien `Bibliothèque` qui apparaît.
 Puis ouvrir le dossier `Application Support`, et enfin `Libreosteo`.
