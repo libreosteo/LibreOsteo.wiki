@@ -70,6 +70,22 @@ Votre nom d'utilisateur administrateur de Libreosteo apparaîtra après `<User: 
 
 <img src="https://i.screenshot.net/lepgzfd">
 
+# Désinstaller Libreosteo de sa machine
+
+Libreosteo sur MacOS X est constituée de deux applications : 
+ - Libreosteo
+ - LibreosteoService
+
+_LibreosteoService_ fournit l'application qui s'ouvrira dans votre navigateur Web favori. Cette application démarre avec votre machine et tourne en tâche de fond afin de servir votre navigateur à tout moment.
+Par conséquent, si vous essayez de démarrer ou supprimer LibreosteoService vous aurez une erreur car l'application est ouverte.
+
+## Procédure pour supprimer LibreosteoService
+Ouvrir l'application **Terminal**
+et saisir la commande suivante : 
+`sudo /Applications/LibreosteoService.app/Contents/MacOS/uninstall.sh`
+
+La désinstallation du logiciel s'opère.
+Lorsque l'action est terminée vous pouvez fermer le terminal et mettre _Libreosteo_ et _LibreosteoService_ dans la corbeille pour finaliser la désinstallation.
 # En cas de problème
 
 Si il s'agit d'un problème d'exécution, il vous faudra fournir le maximum d'information aux développeurs : 
