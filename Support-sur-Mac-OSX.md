@@ -10,20 +10,20 @@ Choisissez la fonction Import/Export, puis cliquez sur lien "Obtenir l'archive".
 <img src="https://i.screenshot.net/l96kkuz">
 
 
-Le fichier que vous obtenez permet la restauration complète de votre base lors d'une réinstallation de Libreosteo (sur une autre machine par exemple).
+Le fichier que vous obtenez permet la restauration complète de votre base ainsi que les documents associés à vos patients lors d'une réinstallation de Libreosteo (sur une autre machine par exemple).
 
-## La sauvegarde de la base uniquement
+## La sauvegarde de la base et des documents en mode dégradé
 
-Ce cas consiste uniquement à sauvegarder le fichier base patient (nommé `db.sqlite3`). La restauration dans ce cas ne peut être effectuée depuis le logiciel mais en remplaçant le fichier existant d'une installation de Libreosteo.
+Ce cas consiste uniquement à sauvegarder le fichier base patient (nommé `db.sqlite3`) et le dossier `media`. La restauration dans ce cas ne peut être effectuée depuis le logiciel mais en remplaçant le fichier existant `db.sqlite3` d'une installation de Libreosteo et plaçant le dossier `media`.
 
-Ce fichier se situe dans `~/Library/Application Support/Libreosteo` (Le ~ signifie votre dossier personnel, on appelle cela le `home`)
+Ce fichier `db.sqlite3` se situe dans `~/Library/Application Support/Libreosteo` (Le ~ signifie votre dossier personnel, on appelle cela le `home`)
 Sous Finder <img src="https://support.apple.com/library/content/dam/edam/applecare/images/en_US/macos/macOS-high-sierra-finder-topic-icon.png" alt="Finder" width="25">, les dossiers sont traduits et il s'agit d'un dossier système. Il est caché par défaut dans votre dossier personnel.
 Avec Finder, utiliser le menu `Aller` puis maintenez la touche `Options` ou `Alt` enfoncée. Cliquez sur le lien `Bibliothèque` qui apparaît.
 Puis ouvrir le dossier `Application Support`, et enfin `Libreosteo`.
 Vous y verrez un certain nombre de fichier. La base patient est contenue entièrement dans le fichier `db.sqlite3`.
 Vous pouvez alors le sauvegarder. 
 
-Lors d'une restauration par remplacement de la base patient, c'est ici qu'il faudra remplacer le fichier db.sqlite3.
+Lors d'une restauration par remplacement de la base patient, c'est ici qu'il faudra remplacer le fichier `db.sqlite3` et déposer le dossier `media`.
 
 Voici une petite vidéo qui vous en fait la démonstration : https://youtu.be/GLchdndkgec
 
