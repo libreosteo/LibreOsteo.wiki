@@ -80,12 +80,15 @@ _LibreosteoService_ fournit l'application qui s'ouvrira dans votre navigateur We
 Par conséquent, si vous essayez de démarrer ou supprimer LibreosteoService vous aurez une erreur car l'application est ouverte.
 
 ## Procédure pour supprimer LibreosteoService
-Ouvrir l'application **Terminal**
-et saisir la commande suivante : 
+Ouvrir l'application `Terminal` (Depuis le lanceur, tapez Terminal, ou bien cherchez dans `Applications/Utilitaires`)
+et saisir la commande suivante :
+ 
 `sudo /Applications/LibreosteoService.app/Contents/MacOS/uninstall.sh`
 
 La désinstallation du logiciel s'opère.
 Lorsque l'action est terminée vous pouvez fermer le terminal et mettre _Libreosteo_ et _LibreosteoService_ dans la corbeille pour finaliser la désinstallation.
+
+
 # En cas de problème
 
 Si il s'agit d'un problème d'exécution, il vous faudra fournir le maximum d'information aux développeurs : 
