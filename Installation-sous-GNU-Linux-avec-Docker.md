@@ -98,3 +98,23 @@ Pour supprimer l'instance par défaut :
 Si on veut supprimer une autre instance, il suffit d'indiquer son nom:
 
  `sudo libreosteo remove preprod`
+
+## Et sous windows ? ##
+
+* Installer docker : https://www.docker.com/get-started
+* Créer un fichier docker-compose.yml:
+```
+version: '3'
+
+services:
+  libreosteo:
+    image: littlejo/libreosteo
+    ports:
+      - "8085:8085"
+    volumes:
+      - C:\libreosteo\media:/Libreosteo/media
+      - C:\libreosteo\sql:/Libreosteo/sql
+    restart: always
+```
+* lancer en ligne de commande où il y a le fichier docker-compose.yml:
+`docker-compose up -d`
