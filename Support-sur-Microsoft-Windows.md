@@ -5,10 +5,10 @@ Libreosteo fournit une fonction d'archivage de la base patient. C'est la méthod
 
 Pour cela, connectez vous sur Libreosteo. Une fois identifié correctement, dans le bandeau supérieur, déroulez le menu sous votre nom d'utilisateur. 
 
-<img src="https://i.screenshot.net/ve0zzh5">
+<img src="https://libreosteo.github.io/img/Import_export.png">
 
 Choisissez la fonction Import/Export, puis cliquez sur lien "Obtenir l'archive". 
-<img src="https://i.screenshot.net/l96kkuz">
+<img src="https://libreosteo.github.io/img/Archive.png">
 
 
 Le fichier que vous obtenez permet la restauration complète de votre base lors d'une réinstallation de Libreosteo (sur une autre machine par exemple).
