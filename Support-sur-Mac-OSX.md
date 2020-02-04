@@ -4,10 +4,10 @@ Libreosteo fournit une fonction d'archivage de la base patient. C'est la méthod
 
 Pour cela, connectez vous sur Libreosteo. Une fois identifié correctement, dans le bandeau supérieur, déroulez le menu sous votre nom d'utilisateur. 
 
-<img src="https://libreosteo.github.io/img/Import_export.png">
+<img src="https://libreosteo.github.io/img/Import_export.png"/>
 
 Choisissez la fonction Import/Export, puis cliquez sur lien "Obtenir l'archive". 
-<img src="https://libreosteo.github.io/img/Archive.png">
+<img src="https://libreosteo.github.io/img/Archive.png"/>
 
 
 Le fichier que vous obtenez permet la restauration complète de votre base ainsi que les documents associés à vos patients lors d'une réinstallation de Libreosteo (sur une autre machine par exemple).
@@ -52,7 +52,7 @@ Une clé apparaît, c'est la saisie du mot de passe qui est masquée, mais tout 
 
 Une confirmation vous est demandée.
 
-<img src="https://i.screenshot.net/r0py7ig">
+<img src="https://libreosteo.github.io/img/macos1.png"/>
 
 Le mot de passe est changé :+1: 
 
@@ -68,7 +68,7 @@ Puis dans la console qui apparaît saisissez la séquence de ligne suivante :
 
 Votre nom d'utilisateur administrateur de Libreosteo apparaîtra après `<User: ` comme surligné sur la capture suivante. Faire la combinaison de touche `Ctrl+D` pour sortir de cette fonction (affiche `^D` dans le Terminal)
 
-<img src="https://i.screenshot.net/lepgzfd">
+<img src="https://libreosteo.github.io/img/macos2.png"/>
 
 # Désinstaller Libreosteo de sa machine
 
@@ -103,15 +103,15 @@ Après une installation de Libreosteo, si quelque chose s'est mal passé, les d�
 Pour cela utilisez l'application `Console` de Mac Os X <img src="https://s2.qwant.com/thumbr/0x0/e/6/14c0c5a66568a38b5c17f518c1c3e2eee702c49e4c16c63f0c2f23c6455564/console-mac-icon-300x259.jpg?u=http%3A%2F%2Fcdn.osxdaily.com%2Fwp-content%2Fuploads%2F2015%2F04%2Fconsole-mac-icon-300x259.jpg&q=0&b=1&p=0&a=1" width="25">.
 Une fois ouverte naviguez dans la liste à gauche pour accéder au noeud de l'arbre `/var/log`
 
-<img src="https://i.screenshot.net/l9pjobw">
+<img src="https://libreosteo.github.io/img/macos4.png"/>
 
 Puis descendez à nouveau jusqu'au fichier `install.log` et faites le clic-droit pour avoir le menu contextuel sur l'élément sélectionné. Ouvrez l'emplacement du fichier dans Finder.
 
-<img src="https://i.screenshot.net/96p5gbd">
+<img src="https://libreosteo.github.io/img/macos5.png"/>
 
 Il ne vous reste plus qu'à l'envoyer ou le copier pour le fournir aux développeurs.
 
-<img src="https://i.screenshot.net/lx0epc1">
+<img src="https://libreosteo.github.io/img/macos6.png"/>
 
 ## Les logs d'exécution du logiciel
 
