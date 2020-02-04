@@ -68,7 +68,7 @@ Puis dans la console qui apparaît saisissez la séquence de ligne suivante :
 
 Votre nom d'utilisateur administrateur de Libreosteo apparaîtra après `<User: ` comme surligné sur la capture suivante. Faire la combinaison de touche `Ctrl+D` pour sortir de cette fonction (affiche `^D` dans le Terminal)
 
-<img src="https://libreosteo.github.io/img/macos2.png"/>
+<img src="https://libreosteo.github.io/img/macos3.png"/>
 
 # Désinstaller Libreosteo de sa machine
 
