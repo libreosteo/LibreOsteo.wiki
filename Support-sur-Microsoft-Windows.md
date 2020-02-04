@@ -5,10 +5,10 @@ Libreosteo fournit une fonction d'archivage de la base patient. C'est la méthod
 
 Pour cela, connectez vous sur Libreosteo. Une fois identifié correctement, dans le bandeau supérieur, déroulez le menu sous votre nom d'utilisateur. 
 
-<img src="https://libreosteo.github.io/img/Import_export.png">
+<img src="https://libreosteo.github.io/img/Import_export.png"/>
 
 Choisissez la fonction Import/Export, puis cliquez sur lien "Obtenir l'archive". 
-<img src="https://libreosteo.github.io/img/Archive.png">
+<img src="https://libreosteo.github.io/img/Archive.png"/>
 
 
 Le fichier que vous obtenez permet la restauration complète de votre base lors d'une réinstallation de Libreosteo (sur une autre machine par exemple).
@@ -42,10 +42,10 @@ Pour retrouver son identifiant, ou bien réinitialiser son mot de passe, il va f
  - Puis le dossier `Program Files (x86)` et enfin `Libreosteo`
  - Ensuite aller dans le menu `Fichier`, `Ouvrir Windows PowerShell`
  - Cliquez sur `Ouvrir Windows PowerShell en tant qu'administrateur` 
-<img src="https://i.screenshot.net/voq1mhq" />
+<img src="https://libreosteo.github.io/img/power-shell.png">
 
  - Confirmez l'ouverture de Windows PowerShell, en autorisant l'application
-<img src="https://i.screenshot.net/vr5jpfg" />
+<img src="https://libreosteo.github.io/img/confirm-power-shell">
 
 **Dans la suite de cet article nous supposerons que le login de l'utilisateur est `demo`.**
 
@@ -54,14 +54,14 @@ Pour retrouver son identifiant, ou bien réinitialiser son mot de passe, il va f
 Saisissez la commande suivante dans PowerShell.
     `.\manager.exe changepassword demo`
 
-<img src="https://i.screenshot.net/vynq0hx" />
+<img src="https://libreosteo.github.io/img/change-password.png">
 
 
 Après le mot `Password:`, vous devez saisir le nouveau mot de passe. Cette saisie est masquée, mais tout ce que vous frappez au clavier est considérée comme le mot de passe. Validez votre saisie en frappant la touche "Entrée".
 
 Une confirmation vous est demandée.
 
-<img src="https://i.screenshot.net/vypnzc4" />
+<img src="https://libreosteo.github.io/img/change-password-success.png">
 
 Le mot de passe est changé :+1: 
 
@@ -70,7 +70,7 @@ Le mot de passe est changé :+1:
 De la même manière dans le terminal, saisissez la commande suivante : 
     `.\manager.exe shell`
 
-<img src="https://i.screenshot.net/vl4kgam" />
+<img src="https://libreosteo.github.io/img/shell.png">
 
 Puis dans la console qui apparaît saisissez la séquence de ligne suivante : 
 
@@ -79,7 +79,7 @@ Puis dans la console qui apparaît saisissez la séquence de ligne suivante :
 
 Votre nom d'utilisateur administrateur de Libreosteo apparaîtra après `<User: ` comme surligné sur la capture suivante. Vous pouvez alors fermer Windows PowerShell par la croix en haut à droite.
 
-<img src="https://i.screenshot.net/v9rkgie" />
+<img src="https://libreosteo.github.io/img/shell-identifiant-highligted.png">
 
 # En cas de problème
 
@@ -105,4 +105,4 @@ Les fichiers à récupérer sont alors :
  - libreosteo_access
  - libreosteo_errors
 
-<img src="https://i.screenshot.net/v85eot0" />
+<img src="https://libreosteo.github.io/img/files_selected.png">
