@@ -36,6 +36,9 @@ Cela va démarrer Libreosteo.
 
 Firefox se lance avec l'URL et le port de Libreosteo.
 
+> Sur ChromeOS, avec Docker, l'url est légèrement différente. Il faudra ouvrir le navigateur avec l'url:
+> `http://penguin.termina.linux.test:8085`
+
 ### Backup de libreosteo ###
 
 `sudo libreosteo backup`
