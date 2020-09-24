@@ -46,7 +46,7 @@ Dans la suite de cet article nous supposerons que le login de l'utilisateur est 
 ## Reinitialiser le mot de passe
 
 Saisissez la commande suivante : 
-    `/Applications/Libreosteo.app/Contents/MacOS/manage changepassword demo`
+    `/Applications/LibreosteoService.app/Contents/MacOS/manage changepassword demo`
 
 Une clé apparaît, c'est la saisie du mot de passe qui est masquée, mais tout ce que vous frappez au clavier est considérée comme le mot de passe. Validez votre saisie en frappant la touche "Entrée".
 
@@ -59,7 +59,7 @@ Le mot de passe est changé :+1:
 ## Retrouver son identifiant
 
 De la même manière dans le terminal, saisissez la commande suivante : 
-    `/Applications/Libreosteo.app/Contents/MacOS/manage shell`
+    `/Applications/LibreosteoService.app/Contents/MacOS/manage shell`
 
 Puis dans la console qui apparaît saisissez la séquence de ligne suivante : 
 
