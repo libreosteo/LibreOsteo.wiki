@@ -52,6 +52,27 @@ Pour déployer les ressources statiques sur le serveur, deux opérations sont n�
 
 puis ajouter l'url `/static/' en pointant sur le dossier `/home/<user>/Libreosteo/static/` dans l'interface d'administration de votre webapp.
 
+## Installer sur une base postgresql
+Pour l'utilisation avec une base postgresql de Libreosteo, il suffit d'ajouter un fichier nommé `local.py` au chemin : `Libreosteo/settings/` à côté de `base.py` contenant la configuration postgresql correspondante (changer nom de la base, utilisateur, hôte et port): 
+
+
+    DATABASES = {
+        'default': {
+            'ENGINE': 'django.db.backends.postgresql_psycopg2',
+            'NAME': 'libreosteo-db',
+            'USER': 'user-db',
+            'HOST': 'localhost',
+            'PORT': 5432,
+        }
+    }
+
+Ajouter également le package `psycopg2` : 
+
+    pip install psycopg2
+
+et enfin refaire la migration : 
+
+    python ./manage.py migrate
 
 ## Décharge de responsabilité
 Vous êtes responsables du traitement de l'information des patients. Si vous hébergez *Libreosteo* en dehors de votre cabinet (chez un hébergeur tel que pythonanywhere, gandi.net, ovh, etc.), n'oubliez pas de mettre en place un certificat SSL valide afin de chiffrer les communications entre votre navigateur au cabinet et le serveur.
