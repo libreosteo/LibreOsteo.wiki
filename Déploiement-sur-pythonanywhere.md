@@ -4,7 +4,7 @@ Afin de déployer Libreosteo sur pythonanywhere, vous pouvez suivre cette petite
 Commencez par créer un environnement virtuel dans lequel Libreosteo sera exécuté. Pythonanywhere donne de précieux conseils à ce [sujet](https://help.pythonanywhere.com/pages/Virtualenvs) 
 Ensuite télécharger le zip de la version que vous souhaitez sur le serveur. Vous pouvez utiliser `wget` pour ce faire.
 
-    wget -c https://github.com/libreosteo/Libreosteo/archive/v0.4.2.tar.gz
+    wget -c https://github.com/libreosteo/Libreosteo/archive/v0.6.0.tar.gz
 
 Décompresser le tout dans un dossier nommé *Libreosteo*. A la racine seront placés les éléments d'indexation et la base sqlite3 si vous souhaitez utiliser une base sqlite. Sinon connectez le tout à votre serveur PostgreSQL.
 
@@ -14,14 +14,12 @@ placez vous dans le répertoire *Libreosteo* et activez l'environnement virtuale
 
 Lancez la commande : 
 
-    pip install -r requirements/requ-py2.txt
-si vous êtes sous python 2 sinon
-  
+
     pip install -r requirements/requirements.txt
 
 Puis installer les librairies javascript nécessaires : 
 
-    bower update
+    yarn
 
 Mettre à jour la base de données
     python manage.py migrate
@@ -33,7 +31,7 @@ Pour cela il faut éditer le WSGI de votre webapp définie dans Pythonanywhere a
 
     import os
     import sys
-    path = '/home/garthylou/Libreosteo'
+    path = '/home/myuser/Libreosteo'
     if path not in sys.path:
         sys.path.append(path)
     
