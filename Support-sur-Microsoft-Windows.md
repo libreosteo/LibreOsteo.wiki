@@ -27,6 +27,11 @@ Ce fichier `db.sqlite3` et dossier `media` se situent dans `C:\Program Files (x8
 
 Le fichier `db.sqlite3` est alors à sauvegarder ainsi que le dossier `media`. Si vous voulez restaurer une base à un instant donné, remplacer le fichier alors situé à cet emplacement par votre sauvegarde avec le dossier `media` correspondant. Ils doivent être synchronisés (ie. sauvegardés en même temps, restaurés en même temps).
 
+Pour effectuer la réstauration, il faudra arrêter le service Libreosteo, sinon le fichier existant sera verrouillé contre toute écriture et écrasement. Pour cela, Appuyer sur le bouton Windows, et faites une recherche de "Services".
+Une application "Gestionnaire de services" sera alors trouvée. Ouvrez là, dans la liste qui s'affiche au centre, sont présentés tous les services qui s'exécutent sur la machine. Cherchez alors le service Libreosteo Service. Faire clic-droit, arrêter.
+
+Vous pouvez alors mettre à jour le fichier db.sqlite3 et les medias. Puis redémarrer le service. La base de données est prise en compte.
+
 Il vous faudra "Reindexer" la base ensuite pour que la recherche fonctionne.
 
 Cette fonction est disponible dans le menu utilisateur directement lorsque l'on est identifié en tant qu'administrateur.
