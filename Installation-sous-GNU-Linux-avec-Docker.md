@@ -14,19 +14,16 @@ par exemple, sous Ubuntu, on peut installer le packager docker.io :
 
 Il suffit de taper les lignes suivantes :
 
-`git clone -b develop https://github.com/libreosteo/Libreosteo.git`
+`curl -Ls https://github.com/libreosteo/LibreOsteo/blob/master/Docker/deploy/sqlite/dist/auto_install?raw=true --output auto_install`
 
-Cela télécharge les fichiers pour l'installation.
-
-`cd Libreosteo/Docker/deploy/sqlite/`
-
-`sudo ./install-libreosteo.sh`
+puis
+`chmox +x auto_install && sudo ./auto_install`
 
 Cela va installer les scripts libreosteo.
 
 `sudo libreosteo install`
 
-Cela va démarrer Libreosteo.
+Cela va installer le conteneur logiciel LibreOsteo.
 
 ## Utilisation simple ##
 
@@ -36,8 +33,9 @@ Cela va démarrer Libreosteo.
 
 Firefox se lance avec l'URL et le port de Libreosteo.
 
-> Sur ChromeOS, avec Docker, l'url est légèrement différente. Il faudra ouvrir le navigateur avec l'url:
+> Sur d'anciennes version ChromeOS avec Docker, l'url est légèrement différente. Il faudra ouvrir le navigateur avec l'url:
 > `http://penguin.termina.linux.test:8085`
+> Sur les versions récentes, http://localhost:8085/ fonctionne très bien.
 
 ### Backup de libreosteo ###
 
@@ -61,8 +59,6 @@ user est l'utilisateur de libreosteo qui a été choisi a l'installation
 `libreosteo help`
 
 ### Tout désinstaller ###
-
-`cd Libreosteo/Docker/deploy/sqlite/`
 
 `sudo ./uninstall-libreosteo.sh`
 
