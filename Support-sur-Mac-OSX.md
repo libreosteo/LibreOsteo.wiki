@@ -121,4 +121,5 @@ Ces fichiers se situent dans `~/Library/Application Support/Libreosteo` (Le ~ si
 Sous Finder <img src="https://support.apple.com/library/content/dam/edam/applecare/images/en_US/macos/macOS-high-sierra-finder-topic-icon.png" alt="Finder" width="25">, les dossiers sont traduits et il s'agit d'un dossier système. Il est caché par défaut dans votre dossier personnel.
 Avec Finder, utiliser le menu `Aller` puis maintenez la touche `Options` ou `Alt` enfoncée. Cliquez sur le lien `Bibliothèque` qui apparaît.
 Puis ouvrir le dossier `Application Support`, et enfin `Libreosteo`.
+Voici une petite vidéo qui vous en fait la démonstration : https://youtu.be/GLchdndkgec
 Vous y verrez un certain nombre de fichiers, il faut prendre alors `errors.log` et `access.log` et les fournir aux développeurs
