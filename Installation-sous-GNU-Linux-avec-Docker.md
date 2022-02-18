@@ -17,7 +17,7 @@ Il suffit de taper les lignes suivantes :
 `curl -Ls https://github.com/libreosteo/LibreOsteo/blob/master/Docker/deploy/sqlite/dist/auto_install?raw=true --output auto_install`
 
 puis
-`chmox +x auto_install && sudo ./auto_install`
+`chmod +x auto_install && sudo ./auto_install`
 
 Cela va installer les scripts libreosteo.
 
@@ -107,7 +107,7 @@ version: '3'
 
 services:
   libreosteo:
-    image: littlejo/libreosteo
+    image: libreosteo/libreosteo-http
     ports:
       - "8085:8085"
     volumes:
