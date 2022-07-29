@@ -62,6 +62,9 @@ Pour retrouver son identifiant, ou bien réinitialiser son mot de passe, il va f
  - Confirmez l'ouverture de Windows PowerShell, en autorisant l'application
 <img src="https://libreosteo.github.io/img/confirm-power-shell">
 
+ - Sous Windows 11, vous devez vous rendre dans le dossier adéquat en tapant : 
+`cd C:\Program Files (x86)\Libreosteo`
+
 **Dans la suite de cet article nous supposerons que le login de l'utilisateur est `demo`.**
 
 ## Reinitialiser le mot de passe
