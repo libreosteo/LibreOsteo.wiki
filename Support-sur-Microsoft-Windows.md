@@ -40,6 +40,7 @@ Cette fonction est disponible dans le menu utilisateur directement lorsque l'on 
 
 Pour retrouver son identifiant, ou bien réinitialiser son mot de passe, il va falloir utiliser des fonctions d'administration de Libreosteo.
 
+## Windows 10
  - Ouvrez votre Explorateur de fichiers
 <img src="https://msegceporticoprodassets.blob.core.windows.net/asset-blobs/15415_fr_1"/> 
 
@@ -47,6 +48,15 @@ Pour retrouver son identifiant, ou bien réinitialiser son mot de passe, il va f
  - Puis le dossier `Program Files (x86)` et enfin `Libreosteo`
  - Ensuite aller dans le menu `Fichier`, `Ouvrir Windows PowerShell`
  - Cliquez sur `Ouvrir Windows PowerShell en tant qu'administrateur` 
+
+## Windows 11
+
+ - Cliquer sur le menu Windows
+ - Taper `powershell`
+ - l'entrée `Windows Powershell` apparaît.
+ - Dans les sous-sélections à droite choisir `Windows Powershell en tant qu'administrateur`
+
+## Windows PowerShell
 <img src="https://libreosteo.github.io/img/power-shell.png">
 
  - Confirmez l'ouverture de Windows PowerShell, en autorisant l'application
