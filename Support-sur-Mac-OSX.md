@@ -1,5 +1,5 @@
-# Installation on MacOS
-Follow the [dedicated page](https://github.com/libreosteo/LibreOsteo/wiki/Installation_Macosx)
+# Installation sur MacOS
+Suivre la [page dédiée](https://github.com/libreosteo/LibreOsteo/wiki/Installation_Macosx)
 
 # Sauvegarder la base patient
 ## L'archivage
