@@ -1,3 +1,6 @@
+# Installation sur Microsoft Windows
+Suivre la [page dédiée](https://github.com/libreosteo/LibreOsteo/wiki/Installation_Windows)
+
 # Sauvegarder la base patient
 
 ## L'archivage
