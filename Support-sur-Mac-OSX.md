@@ -1,3 +1,6 @@
+# Installation on MacOS
+Follow the [dedicated page](https://github.com/libreosteo/LibreOsteo/wiki/Installation_Macosx)
+
 # Sauvegarder la base patient
 ## L'archivage
 Libreosteo fournit une fonction d'archivage de la base patient. C'est la méthode préconisée pour sauvegarder vos données. Vous pouvez ensuite les mettre sur un stockage distant (type cloud), disque dur externe, clé usb, etc.
