@@ -125,5 +125,7 @@ Les fichiers à récupérer sont alors :
  - errors
  - libreosteo_access
  - libreosteo_errors
+ - console
+ - default
 
 <img src="https://libreosteo.github.io/img/files_selected.png">
