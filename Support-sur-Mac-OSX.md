@@ -125,4 +125,4 @@ Sous Finder <img src="https://support.apple.com/library/content/dam/edam/appleca
 Avec Finder, utiliser le menu `Aller` puis maintenez la touche `Options` ou `Alt` enfoncée. Cliquez sur le lien `Bibliothèque` qui apparaît.
 Puis ouvrir le dossier `Application Support`, et enfin `Libreosteo`.
 Voici une petite vidéo qui vous en fait la démonstration : https://youtu.be/GLchdndkgec
-Vous y verrez un certain nombre de fichiers, il faut prendre alors `errors.log` et `access.log` et les fournir aux développeurs
+Vous y verrez un certain nombre de fichiers, il faut prendre alors `errors.log`, `access.log`, `console.log`,`default.log` et les fournir aux développeurs
