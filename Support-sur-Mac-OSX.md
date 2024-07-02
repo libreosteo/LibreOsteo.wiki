@@ -36,6 +36,11 @@ Il vous faudra "Reindexer" la base ensuite pour que la recherche fonctionne.
 
 Cette fonction est disponible dans le menu utilisateur directement lorsque l'on est identifié en tant qu'administrateur.
 
+# Repartir de zéro avec la base patient
+
+Procéder à une desinstallation de Libreosteo sur la machine, puis supprimer le fichier db.sqlite3. 
+Pour localiser ce fichier, utiliser Finder, ouvrir le menu "Aller" et appuyer sur la touche "Option", une entrée de menu apparaît "Bibliothèque" ou "Library". Cliquer sur cette entrée,  aller dans le dossier Application Support puis Libreosteo. Supprimer alors le fichier db.sqlite3 et procéder à une réinstallation.
+
 
 # Retrouver son identifiant / son mot de passe
 
