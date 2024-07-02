@@ -39,7 +39,11 @@ Cette fonction est disponible dans le menu utilisateur directement lorsque l'on 
 # Repartir de zéro avec la base patient
 
 Procéder à une desinstallation de Libreosteo sur la machine, puis supprimer le fichier db.sqlite3. 
-Pour localiser ce fichier, utiliser Finder, ouvrir le menu "Aller" et appuyer sur la touche "Option", une entrée de menu apparaît "Bibliothèque" ou "Library". Cliquer sur cette entrée,  aller dans le dossier Application Support puis Libreosteo. Supprimer alors le fichier db.sqlite3 et procéder à une réinstallation.
+
+Pour localiser ce fichier, utiliser Finder<img src="https://support.apple.com/library/content/dam/edam/applecare/images/en_US/macos/macOS-high-sierra-finder-topic-icon.png" alt="Finder" width="25">, ouvrir le menu `Aller` et appuyer sur la touche `Option`, une entrée de menu apparaît `Bibliothèque` ou `Library`.
+Cliquer sur cette entrée,  aller dans le dossier Application Support puis Libreosteo.
+Supprimer alors le fichier db.sqlite3 et procéder à une réinstallation.
+Une petite vidéo pour visualiser la procédure pour localiser le fichier : https://youtu.be/GLchdndkgec
 
 
 # Retrouver son identifiant / son mot de passe
