@@ -23,8 +23,6 @@ Ce cas consiste uniquement à sauvegarder le fichier base patient (nommé `db.sq
 Ce fichier `db.sqlite3` et dossier `media` se situent dans `C:\Program Files (x86)\Libreosteo` pour une installation standard. Si vous avez modifié le chemin lors de l'installation, veuillez vous référer au chemin saisi lors de l'installation du logiciel.
 
  - Ouvrez l'explorateur de fichiers
-<img src="https://msegceporticoprodassets.blob.core.windows.net/asset-blobs/15415_fr_1"/> 
-
  - Se rendre sur Disque Local (C:)
  - Puis le dossier `Program Files (x86)` et enfin `Libreosteo`
 
@@ -44,8 +42,7 @@ Cette fonction est disponible dans le menu utilisateur directement lorsque l'on 
 Procéder à une desinstallation de Libreosteo sur la machine, puis supprimer le fichier db.sqlite3.
 
 Pour localiser ce fichier,
-  - Ouvrez l'explorateur de fichiers
-<img src="https://msegceporticoprodassets.blob.core.windows.net/asset-blobs/15415_fr_1"/> 
+ - Ouvrez l'explorateur de fichiers 
  - Se rendre sur Disque Local (C:)
  - Puis le dossier `Program Files (x86)` et enfin `Libreosteo`
 
